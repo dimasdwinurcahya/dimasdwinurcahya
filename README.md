@@ -14,7 +14,7 @@
 | Project | What it does | Stack | Links |
 |---|---|---|---|
 | **[Sora BMS](https://github.com/dimasdwinurcahya/bms-apps)** | Multi-role Material Design 3 Building Management Platform & mobile Resident Portal (24 pages, 8 REST APIs, 28 PostgreSQL tables, 4 RBAC roles) | Next.js 16 · React 19 · TypeScript · Prisma · Supabase | [Live App](https://sora-bms.vercel.app) · [Case Study](https://dimas.figma.site/projects/building-management) |
-| **[Gerakinaja](https://github.com/dimasdwinurcahya/Gerakinaja-apps)** | Browser-based 3D motion showcase editor with 68 templates, keyframe timeline & local 2K 60fps MP4/WebM export | React 19 · TypeScript · Tailwind v4 · Vite · Canvas | [Live App](https://gerakiinaja.figma.site) · [Case Study](https://dimas.figma.site/projects/motion-showcase) |
+| **[Gerakinaja](https://github.com/dimasdwinurcahya/Gerakinaja-apps)** | Browser-based 3D motion showcase editor with 68 templates, keyframe timeline & local 2K 60fps MP4/WebM export | React 19 · TypeScript · Tailwind v4 · Vite · Canvas | [Live App](https://gerakinajaa.figma.site) · [Case Study](https://dimas.figma.site/projects/motion-showcase) |
 | **[Camzu](https://github.com/dimasdwinurcahya/CamzuApps)** | Offline-first screen recorder & video editor with auto-zoom, Whisper captions, RNNoise & local 4K WebCodecs export | React 19 · TypeScript · WebCodecs · Chrome Extension | [Live App](https://camzu.figma.site) · [Case Study](https://dimas.figma.site/projects/screen-recorder) |
 
 ---
